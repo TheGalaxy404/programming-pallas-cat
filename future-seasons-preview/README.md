@@ -1,0 +1,50 @@
+# Future Seasons Preview — Sandbox & Theory Lab
+
+Four *Programming Pallas Cat* teaser covers previewing upcoming standalone seasons. Each companion volume in [**`TheGalaxy404/pallas-sandbox-lab`**](https://github.com/TheGalaxy404/pallas-sandbox-lab) is dense enough to carry its own full comic season — spanning 2.5D chiplet thermodynamics, multi-agent tactical deadlocks, speculative 11D cosmology, and the Friction Paradox.
+
+> **Epistemic Boundary:** Unlike **Season 0** and **Season 1** (which track verified software and GPU benchmarks in [`constellation-eval`](https://github.com/TheGalaxy404/constellation-eval)), these future season arcs adapt conceptual `/sandbox` and `/theory` volumes (`TRL 1–2`).
+
+---
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/01_silicon_and_thermal_physics.md">
+        <img src="01_Cover_Silicon_And_Thermal_Physics.jpg" alt="Future Season Lab Vol. 1: 2.5D Silicon and the Thermal Needle" width="340" /><br />
+        <b>Future Season • Lab Vol. 1: 2.5D Silicon &amp; The Thermal Needle</b>
+      </a><br />
+      <sub>Null, Void, Pointer, Pip, <code>.EXE</code>, and the OOM Gremlin wrestle with <code>1.5 W/mm²</code> heat flux, phonon bridges, microchannels, and disaggregated 2.5D chiplets.</sub><br />
+      <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/01_silicon_and_thermal_physics.md">Read Lab Volume 1 (~98 KB) &rarr;</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/02_tactical_sandboxes_and_inversions.md">
+        <img src="02_Cover_Tactical_Sandboxes_And_Inversions.jpg" alt="Future Season Lab Vol. 2: Tactical Sandboxes and Inversions" width="340" /><br />
+        <b>Future Season • Lab Vol. 2: Tactical Sandboxes &amp; Inversions</b>
+      </a><br />
+      <sub>Pointer (<code>GAME</code> cap) and Void face off across a holographic 8-node radial war-table while Null holds coffee, Pip sits under a glass dome, and Norton watches the door.</sub><br />
+      <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/02_tactical_sandboxes_and_inversions.md">Read Lab Volume 2 (~51 KB) &rarr;</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/03_11d_cosmology_and_info_physics.md">
+        <img src="03_Cover_11D_Cosmology_And_Info_Physics.jpg" alt="Future Season Lab Vol. 3: 11D Cosmology and Info Physics" width="340" /><br />
+        <b>Future Season • Lab Vol. 3: 11D Cosmology &amp; Info Physics</b>
+      </a><br />
+      <sub>Zero-G comic tour of 11D toroidal manifolds, Bekenstein bounds, quasi-stars, and three custom comic-style cosmology plates (plus two orbiting red apples).</sub><br />
+      <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/03_11d_cosmology_and_info_physics.md">Read Lab Volume 3 (~80 KB) &rarr;</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/04_the_friction_paradox.md">
+        <img src="04_Cover_The_Friction_Paradox.jpg" alt="Future Season Lab Vol. 4: The Friction Paradox" width="340" /><br />
+        <b>Future Season • Lab Vol. 4: The Friction Paradox</b>
+      </a><br />
+      <sub>Null calmly pulls the <code>FRICTION</code> brake lever on a roaring <code>VELOCITY</code> engine while Void monitors the <code>INTENT</code> gauge and <code>.EXE</code> tends a tiny oak sapling.</sub><br />
+      <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/04_the_friction_paradox.md">Read Lab Volume 4 (~20 KB) &rarr;</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+[&larr; Back to Programming Pallas Cat Index](../README.md) &nbsp;|&nbsp; [Open `pallas-sandbox-lab` Repository &rarr;](https://github.com/TheGalaxy404/pallas-sandbox-lab)

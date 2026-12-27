@@ -1,6 +1,6 @@
 # Programming Pallas Cat
 
-**AI Systems for Dummies, Delivered by Cats** — the illustrated engineering companion to [**Constellation (`constellation-eval`)**](https://github.com/TheGalaxy404/constellation-eval) and the generalized 6-skill Markdown pack [**Centaur Skills (`centaur-skills`)**](https://github.com/TheGalaxy404/centaur-skills).
+**AI Systems for Dummies, Delivered by Cats** — the illustrated engineering companion to [**Constellation (`constellation-eval`)**](https://github.com/TheGalaxy404/constellation-eval), the generalized 6-skill Markdown pack [**Centaur Skills (`centaur-skills`)**](https://github.com/TheGalaxy404/centaur-skills), and the conceptual future-season library [**Sandbox & Theory Lab (`pallas-sandbox-lab`)**](https://github.com/TheGalaxy404/pallas-sandbox-lab).
 
 <p align="center">
   <a href="season-1-constellation/README.md">
@@ -20,6 +20,7 @@ Every strip translates a real production failure mode encountered while building
 
 * **[Season 0: Skill Origins (`8` slides)](season-0-skill-origins/README.md)** — How the six core workflow skills ([try the generalized Markdown suite in `centaur-skills`](https://github.com/TheGalaxy404/centaur-skills)) were forged before `Constellation` existed.
 * **[Season 1: Building Constellation (`12` slides)](season-1-constellation/README.md)** — From 23 Sci-Fi PDFs and runaway apples to 90/90 sealed audits, deterministic runtime guardrails, and swappable `v1.1` domain cartridges.
+* **[Future Seasons Preview: Sandbox & Theory Lab (`4` covers)](future-seasons-preview/README.md)** — Four teaser covers previewing standalone future seasons adapted from the dense conceptual volumes in [`pallas-sandbox-lab`](https://github.com/TheGalaxy404/pallas-sandbox-lab) (2.5D silicon physics, tactical inversions, 11D cosmology, and the Friction Paradox).
 * **[Canonical Cast, Avatars & Studio Reference Sheets (`4` sheets)](reference-sheets/README.md)** — Character traits, multi-node agent avatars, and the 12 studio zones (`A1`–`A4`, `B`–`I`).
 
 ---
@@ -48,3 +49,4 @@ Comic artwork, character sheets, and gallery pages are licensed under **CC BY 4.
 
 * **Benchmark & Runtime Guardrails:** [TheGalaxy404/constellation-eval](https://github.com/TheGalaxy404/constellation-eval) (MIT code / CC-BY-4.0 synthetic datasets)
 * **Generalized 6-Skill Markdown Suite & Gemini Cartridge:** [TheGalaxy404/centaur-skills](https://github.com/TheGalaxy404/centaur-skills) (MIT)
+* **Future-Season Conceptual Volumes:** [TheGalaxy404/pallas-sandbox-lab](https://github.com/TheGalaxy404/pallas-sandbox-lab) (CC-BY-4.0)
