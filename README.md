@@ -20,7 +20,7 @@ Every strip translates a real production failure mode encountered while building
 
 * **[Season 0: Skill Origins (`8` slides)](season-0-skill-origins/README.md)** — How the six core workflow skills ([try the generalized Markdown suite in `centaur-skills`](https://github.com/TheGalaxy404/centaur-skills)) were forged before `Constellation` existed.
 * **[Season 1: Building Constellation (`12` slides)](season-1-constellation/README.md)** — From 23 Sci-Fi PDFs and runaway apples to 90/90 sealed audits, deterministic runtime guardrails, and swappable `v1.1` domain cartridges.
-* **[Future Seasons Preview: Sandbox & Theory Lab (`6` covers)](future-seasons-preview/README.md)** — Six teaser covers previewing standalone future seasons adapted from the conceptual volumes in [`pallas-sandbox-lab`](https://github.com/TheGalaxy404/pallas-sandbox-lab) (2.5D silicon physics, tactical inversions, 11D cosmology, the Friction Paradox, grounded AI self-training, and "Lucky Guesses" spin-offs).
+* **[Future Seasons Preview: Sandbox & Theory Lab (`6` covers + `1` bonus)](future-seasons-preview/README.md)** — Six future-season teaser covers plus a Special Bonus *Review-Bus Chronicles* cover adapted from [`pallas-sandbox-lab`](https://github.com/TheGalaxy404/pallas-sandbox-lab) (2.5D silicon, tactical inversions, 11D cosmology, Friction Paradox, grounded AI, Lucky Guesses, and `MG-C`/the `DAG`s behind `constellation-eval`).
 * **[Canonical Cast, Avatars & Studio Reference Sheets (`4` sheets)](reference-sheets/README.md)** — Character traits, multi-node agent avatars, and the 12 studio zones (`A1`–`A4`, `B`–`I`).
 
 ---

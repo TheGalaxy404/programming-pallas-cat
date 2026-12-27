@@ -1,6 +1,6 @@
 # Future Seasons Preview — Sandbox & Theory Lab
 
-Six *Programming Pallas Cat* teaser covers previewing upcoming standalone seasons. Each companion volume in [**`TheGalaxy404/pallas-sandbox-lab`**](https://github.com/TheGalaxy404/pallas-sandbox-lab) is sized to carry its own comic season — spanning 2.5D chiplet thermodynamics, multi-agent tactical deadlocks, speculative 11D cosmology, the Friction Paradox, grounded AI self-training architectures, and side-by-side "Lucky Guesses" spin-offs.
+Six *Programming Pallas Cat* teaser covers previewing upcoming standalone seasons—plus a **Special Bonus** cover chronicling the real multi-agent review bus (`MG-C` & the `DAG`s) behind `constellation-eval`. Each companion volume in [**`TheGalaxy404/pallas-sandbox-lab`**](https://github.com/TheGalaxy404/pallas-sandbox-lab) is sized to carry its own comic arc.
 
 > **Epistemic Boundary:** Unlike **Season 0** and **Season 1** (which track verified software and GPU benchmarks in [`constellation-eval`](https://github.com/TheGalaxy404/constellation-eval)), these future season arcs adapt conceptual `/sandbox` and `/theory` volumes (`TRL 1–2`).
 
@@ -58,7 +58,17 @@ Six *Programming Pallas Cat* teaser covers previewing upcoming standalone season
         <b>Future Season • Lab Vol. 6: Lucky Guesses &amp; Spin-Offs</b>
       </a><br />
       <sub>Null blindly hits a bullseye while Void checks the receipts, Pip wears a paper villain mustache with a smart toaster, and 22 real-world breakthroughs face off against their studio-cat spin-offs.</sub><br />
-      <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/06_lucky_guesses_and_spinoffs.md">Read Lab Volume 6 (~15 KB) &rarr;</a>
+      <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/06_lucky_guesses_and_spinoffs.md">Read Lab Volume 6 (~17 KB) &rarr;</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/07_the_review_bus_chronicles.md">
+        <img src="07_Cover_The_Review_Bus_Chronicles.jpg" alt="Special Bonus Lab Vol. 7: The Review-Bus Chronicles" width="340" /><br />
+        <b>Special Bonus • Lab Vol. 7: The Review-Bus Chronicles</b>
+      </a><br />
+      <sub>Null surrounded by all five canonical agent avatars (<code>MG-C</code>, <code>DAG-N</code>, <code>DAG-O</code>, <code>DAG-C</code>, <code>PIP</code>) with pneumatic sticky-note tubes recounting real review-bus dispatches <code>[#001]–[#037]</code>.</sub><br />
+      <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/07_the_review_bus_chronicles.md">Read Special Bonus Vol. 7 (~12 KB) &rarr;</a>
     </td>
   </tr>
 </table>
