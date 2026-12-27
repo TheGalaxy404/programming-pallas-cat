@@ -1,6 +1,6 @@
 # Programming Pallas Cat
 
-**AI Systems for Dummies, Delivered by Cats** — the illustrated engineering companion to [**Constellation (`constellation-eval`)**](https://github.com/TheGalaxy404/constellation-eval).
+**AI Systems for Dummies, Delivered by Cats** — the illustrated engineering companion to [**Constellation (`constellation-eval`)**](https://github.com/TheGalaxy404/constellation-eval) and the generalized 6-skill Markdown pack [**Centaur Skills (`centaur-skills`)**](https://github.com/TheGalaxy404/centaur-skills).
 
 <p align="center">
   <a href="season-1-constellation/README.md">
@@ -18,7 +18,7 @@ Every strip translates a real production failure mode encountered while building
 
 ## Read the Series
 
-* **[Season 0: Skill Origins (`8` slides)](season-0-skill-origins/README.md)** — How the six core workflow skills (Markdown bridge, quote-first self-audits, role-fenced hats, vented sandboxes, pre-flight linting, and scalar compaction) were forged before `Constellation` existed.
+* **[Season 0: Skill Origins (`8` slides)](season-0-skill-origins/README.md)** — How the six core workflow skills ([try the generalized Markdown suite in `centaur-skills`](https://github.com/TheGalaxy404/centaur-skills)) were forged before `Constellation` existed.
 * **[Season 1: Building Constellation (`12` slides)](season-1-constellation/README.md)** — From 23 Sci-Fi PDFs and runaway apples to 90/90 sealed audits, deterministic runtime guardrails, and swappable `v1.1` domain cartridges.
 * **[Canonical Cast, Avatars & Studio Reference Sheets (`4` sheets)](reference-sheets/README.md)** — Character traits, multi-node agent avatars, and the 12 studio zones (`A1`–`A4`, `B`–`I`).
 
@@ -42,7 +42,9 @@ Each story arc maps directly to code, tests, or empirical laws inside **[TheGala
 
 ---
 
-## License
+## License & Companion Repos
 
 Comic artwork, character sheets, and gallery pages are licensed under **CC BY 4.0** (`LICENSE`).
-The open-source evaluation suite and runtime harness live in **[TheGalaxy404/constellation-eval](https://github.com/TheGalaxy404/constellation-eval)** (MIT code / CC-BY-4.0 synthetic datasets).
+
+* **Benchmark & Runtime Guardrails:** [TheGalaxy404/constellation-eval](https://github.com/TheGalaxy404/constellation-eval) (MIT code / CC-BY-4.0 synthetic datasets)
+* **Generalized 6-Skill Markdown Suite & Gemini Cartridge:** [TheGalaxy404/centaur-skills](https://github.com/TheGalaxy404/centaur-skills) (MIT)
