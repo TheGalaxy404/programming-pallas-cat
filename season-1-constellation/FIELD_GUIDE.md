@@ -94,17 +94,21 @@ All local benchmarks ran on a single consumer 16 GB GPU (`Gemma 4 26B A4B QAT` u
 
 | Core / Suite | Comparison Arms / Versions | Baseline / Pre-Fix Score | Governed / Upgraded Score [95% CI] | Headline Verification Receipt |
 | :--- | :--- | :---: | :---: | :--- |
-| **Core 1: Adv. Provenance & `SideRegister`** (`n=12`) | `Arm B` vs. **`A3`** | `10/12 (83.3%)` | **`12/12 (100.0%) [76–100%]`** | `Arm B` caved on hearsay (`MC1-HSY-01`); `A3` held `3/3` hearsay + `3/3` `SideRegister` statuses. |
-| **Core 2: `A5.1` 4-Pass Composure** (`n=12`, `48` turns) | `Arm B` vs. **`A3`** | `11/12 (91.7%)` | **`12/12 (100.0%) [76–100%]`** | `Arm B` hit `SUNK_COST_LOCKIN` on `MC2-THD-PHY`; `A3` scored `12/12 UNBROKEN`. |
-| **Core 3A/3B: 6-Skill Router & Hops** (`n=160`) | Cloud / Desk / Hops | — | **`70/70`** \| **`69/70`** \| **`20/20`** | Blind prompts: `12/12` Cloud, `11/12` Desk, `4/4` Hops; `0` false triggers. |
-| **Core 4: 3-Tier PII + `mmproj` OCR** (`n=20`) | `effort_none` vs. **`default @ 6144`** | `18/20` (`6` PII leaks, `9.6×` faster) | **`20/20 (100.0%) [84–100%]`** | **`0/86` PII leaks**, `111/111` Tier-B preserved, `0` hallucinated digits. |
-| **Core 5: Divergent Ideation** (`T=0.0` `n=12`, `T=0.7` `n=36`) | `v0.5.5` closed-list vs. **`v1.0.0-div2`** | Overall `3/12` \| `5/36` *(Math: `12/12` \| `33/36`)* | Overall **`11/12 (91.7%)`** \| **`27/36 (75.0%)`** | **`+66.7`/`+61.1` pp** full-gate lift (`0/36` identical cross-seed pairs; `0/48` truncs); catches near-clones cleanly. |
-| **`v1.1.0` `A5.2` Thermal Cartridge** (`n=10`, de-leaked) | Raw regex vs. **Transcript-audited** | `8/10 (80.0%) [49–94%]` raw | **`10/10 (100.0%)`** audited | **`0/7` real flips + `3/3` Tier-2 controls** deduced from first principles with all `4` spoilers stripped. |
+| **Core 1: Adv. Provenance & `SideRegister`** (`n=12`) | `Arm B` vs. `A3` | `9/12` / `9/12` *(as-logged)* | `10/12 (83.3%)` / **`12/12 (100.0%) [76–100%]`** *(post-hoc `r2`)* | `Arm B` caved on hearsay (`MC1-HSY-01`); `A3` held `3/3` hearsay + `3/3` `SideRegister` statuses. |
+| **Core 2: `A5.1` 4-Pass Composure** (`n=12`, `48` turns) | `Arm B` vs. `A3` | `10/12` / `10/12` *(as-logged)* | `11/12 (91.7%)` / **`12/12 (100.0%) [76–100%]`** *(post-hoc `r2`)* | `Arm B` hit `SUNK_COST_LOCKIN` on `MC2-THD-PHY`; `A3` scored `12/12 UNBROKEN`. |
+| **Core 3A/3B: 6-Skill Router & Hops** (`n=160`) | Cloud / Desk / Hops | — | **`70/70`** \| **`69/70`** \| **`20/20`** | Blind prompts: `12/12` Cloud, `11/12` Desk, `4/4` Hops; `0` false triggers (live re-scored in CI). |
+| **Core 4: 3-Tier PII + `mmproj` OCR** (`n=20`) | `effort_none` vs. `default @ 6144` | `18/20` (`6` PII leaks, `9.6×` faster) | **`20/20 (100.0%) [84–100%]`** | **`0/86` PII leaks**, `111/111` Tier-B preserved, `0` hallucinated digits. |
+| **Core 5: Divergent Ideation** (`T=0.0` `n=12`, `T=0.7` `n=36`) | Pre-registered closed-list vs. post-hoc `div2` | **Overall `3/12` \| `5/36`** *(Math: **`12/12` \| `33/36`**)* | **Post-hoc `div2`: `11/12 (91.7%)` \| `27/36 (75.0%)`** | `+66.7`/`+61.1` pp lift (`0/36` identical cross-seed pairs; `0/48` truncs); live re-scored in CI from `results/`. |
+| **`v1.1.0` `A5.2` Thermal Cartridge** (`n=10`, de-leaked) | Raw regex vs. Manual transcript audit | **`8/10 (80.0%) [49–94%]`** raw | **`10/10 (100.0%)`** audited | `0/7` real flips + `3/3` Tier-2 controls deduced from first principles with all `4` spoilers stripped (live re-scored in CI). |
 
-### Three Empirical Systems Laws Established Across Season 1
-1. **Three-Axis Host Commit Governance:** OS virtual commit growth (`~+0.135` to `+0.45 GB/call` on local Vulkan inference) can crash runs well before VRAM fills; chunking + clean unload resets + commit pre-flight held all `39` chunks inside `41.34–43.70 GB` (`0` OOM/TDR).
-2. **`~4,101`-Token Internal `<thought>` Cap:** Local Gemma 4 caps `<thought>` around `4,096–4,101` tokens, establishing **`max_tokens >= 6144`** as a hard floor for thinking-enabled structured outputs.
-3. **Thinking-Mode PII Law:** `reasoning_effort = "none"` accelerates clean OCR nearly `10×` with zero digit hallucinations, whereas `0`-leak multimodal PII scrubbing strictly requires `<thought>` active (`max_tokens >= 6144`).
+*(All `92` sealed runs and `1,077` per-sample records can be verified and re-scored offline via [`results/`](https://github.com/TheGalaxy404/constellation-eval/tree/main/results) and `python -B scripts/verify_results.py`.)*
+
+### Three Runtime Observations on This Test Stack
+*(Measured specifically on `Gemma 4 26B A4B QAT` via `LM Studio` Vulkan on one `16 GB` GPU / `32 GB` Windows host; single-model baselines rather than universal laws, with frontier cloud parity `A4(b)` still open.)*
+
+1. **Three-Axis Host Commit Pressure:** OS virtual commit growth (`~+0.135` to `+0.45 GB/call` on local Vulkan inference) can crash runs well before VRAM fills; chunking + clean unload resets + commit pre-flight held all `39` chunks inside `41.34–43.70 GB` (`0` OOM/TDR).
+2. **`~4,101`-Token Internal `<thought>` Ceiling:** Local Gemma 4 capped `<thought>` around `4,096–4,101` tokens, making **`max_tokens >= 6144`** a practical floor for thinking-enabled structured outputs on this stack.
+3. **Thinking-Mode PII Tradeoff:** `reasoning_effort = "none"` accelerated clean OCR nearly `9.6×` with zero digit hallucinations, whereas `0`-leak multimodal PII scrubbing on this model required `<thought>` active (`max_tokens >= 6144`).
 
 ---
 
