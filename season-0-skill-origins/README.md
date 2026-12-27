@@ -1,6 +1,8 @@
 # Season 0: Skill Origins
 
-[Back to Series Home](../README.md) | [Next: Season 1 (Constellation) ->](../season-1-constellation/README.md) | [Code Repo (`constellation-eval`)](https://github.com/TheGalaxy404/constellation-eval)
+[Back to Series Home](../README.md) | [**Companion Engineering Field Guide & Comparative Results (`Core 3 & 4`)**](FIELD_GUIDE.md) | [Next: Season 1 (Constellation) ->](../season-1-constellation/README.md) | [6-Skill Suite (`centaur-skills`)](https://github.com/TheGalaxy404/centaur-skills)
+
+> **Want the real engineering context behind each strip?** Read the **[Season 0 Field Guide](FIELD_GUIDE.md)** for how each of the six skills works under the hood, the exact bottlenecks encountered and solved, and the live `Core 3` & `Core 4` benchmark comparisons.
 
 ---
 
@@ -30,4 +32,4 @@
 
 ---
 
-[Continue to Season 1: Building Constellation ->](../season-1-constellation/README.md)
+[Read the Season 0 Engineering Field Guide ->](FIELD_GUIDE.md) | [Continue to Season 1: Building Constellation ->](../season-1-constellation/README.md)

@@ -1,6 +1,8 @@
 # Season 1: Building Constellation
 
-[<- Season 0: Skill Origins](../season-0-skill-origins/README.md) | [Series Home](../README.md) | [Reference Sheets ->](../reference-sheets/README.md) | [Code Repo (`constellation-eval`)](https://github.com/TheGalaxy404/constellation-eval)
+[<- Season 0: Skill Origins](../season-0-skill-origins/README.md) | [Series Home](../README.md) | [**Companion Engineering Field Guide & Full Comparative Results (`v0.1` → `v1.1.0`)**](FIELD_GUIDE.md) | [Reference Sheets ->](../reference-sheets/README.md)
+
+> **Want the engineering deep-dive and full benchmark tables behind Episodes 1–10?** Read the **[Season 1 Field Guide](FIELD_GUIDE.md)** for how each layer works, every bottleneck we hit and fixed, and all comparative results across `Gemma 4 26B A4B`, `Qwen2.5-7B`, `Core 0–5`, and `v1.1.0` cartridges.
 
 ---
 
@@ -42,4 +44,4 @@
 
 ---
 
-[Explore the Cast & Studio Reference Sheets ->](../reference-sheets/README.md) | [Inspect the Real Harness (`constellation-eval`)](https://github.com/TheGalaxy404/constellation-eval)
+[Read the Season 1 Engineering Field Guide ->](FIELD_GUIDE.md) | [Explore Reference Sheets ->](../reference-sheets/README.md) | [Inspect the Real Harness (`constellation-eval`)](https://github.com/TheGalaxy404/constellation-eval)
