@@ -1,6 +1,6 @@
 # Future Seasons Preview — Sandbox & Theory Lab
 
-Five *Programming Pallas Cat* teaser covers previewing upcoming standalone seasons. Each companion volume in [**`TheGalaxy404/pallas-sandbox-lab`**](https://github.com/TheGalaxy404/pallas-sandbox-lab) is dense enough to carry its own full comic season — spanning 2.5D chiplet thermodynamics, multi-agent tactical deadlocks, speculative 11D cosmology, the Friction Paradox, and grounded AI self-training architectures.
+Six *Programming Pallas Cat* teaser covers previewing upcoming standalone seasons. Each companion volume in [**`TheGalaxy404/pallas-sandbox-lab`**](https://github.com/TheGalaxy404/pallas-sandbox-lab) is sized to carry its own comic season — spanning 2.5D chiplet thermodynamics, multi-agent tactical deadlocks, speculative 11D cosmology, the Friction Paradox, grounded AI self-training architectures, and side-by-side "Lucky Guesses" spin-offs.
 
 > **Epistemic Boundary:** Unlike **Season 0** and **Season 1** (which track verified software and GPU benchmarks in [`constellation-eval`](https://github.com/TheGalaxy404/constellation-eval)), these future season arcs adapt conceptual `/sandbox` and `/theory` volumes (`TRL 1–2`).
 
@@ -44,13 +44,21 @@ Five *Programming Pallas Cat* teaser covers previewing upcoming standalone seaso
     </td>
   </tr>
   <tr>
-    <td align="center" colspan="2">
+    <td align="center" width="50%">
       <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/05_grounded_ai_architectures_and_self_training.md">
         <img src="05_Cover_Grounded_AI_And_Self_Training.jpg" alt="Future Season Lab Vol. 5: Grounded AI and Self-Training" width="340" /><br />
         <b>Future Season • Lab Vol. 5: Grounded AI &amp; Self-Training</b>
       </a><br />
       <sub>Null, Void (<code>SPINE</code> switch), Pointer, Pip inside a self-training loop, and <code>.EXE</code> around a 4-layer bottom-up physics pyramid exploring verifiable self-training, <code>O.C.R.E.</code> loops, and <code>2×2</code> RLHF decoupling.</sub><br />
-      <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/05_grounded_ai_architectures_and_self_training.md">Read Lab Volume 5 (~20 KB) &rarr;</a>
+      <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/05_grounded_ai_architectures_and_self_training.md">Read Lab Volume 5 (~30 KB) &rarr;</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/06_lucky_guesses_and_spinoffs.md">
+        <img src="06_Cover_Lucky_Guesses_And_Spinoffs.jpg" alt="Future Season Lab Vol. 6: Lucky Guesses and Spin-Offs" width="340" /><br />
+        <b>Future Season • Lab Vol. 6: Lucky Guesses &amp; Spin-Offs</b>
+      </a><br />
+      <sub>Null blindly hits a bullseye while Void checks the receipts, Pip wears a paper villain mustache with a smart toaster, and 22 real-world breakthroughs face off against their studio-cat spin-offs.</sub><br />
+      <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/06_lucky_guesses_and_spinoffs.md">Read Lab Volume 6 (~15 KB) &rarr;</a>
     </td>
   </tr>
 </table>
