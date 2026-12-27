@@ -1,6 +1,6 @@
 # Future Seasons Preview — Sandbox & Theory Lab
 
-Four *Programming Pallas Cat* teaser covers previewing upcoming standalone seasons. Each companion volume in [**`TheGalaxy404/pallas-sandbox-lab`**](https://github.com/TheGalaxy404/pallas-sandbox-lab) is dense enough to carry its own full comic season — spanning 2.5D chiplet thermodynamics, multi-agent tactical deadlocks, speculative 11D cosmology, and the Friction Paradox.
+Five *Programming Pallas Cat* teaser covers previewing upcoming standalone seasons. Each companion volume in [**`TheGalaxy404/pallas-sandbox-lab`**](https://github.com/TheGalaxy404/pallas-sandbox-lab) is dense enough to carry its own full comic season — spanning 2.5D chiplet thermodynamics, multi-agent tactical deadlocks, speculative 11D cosmology, the Friction Paradox, and grounded AI self-training architectures.
 
 > **Epistemic Boundary:** Unlike **Season 0** and **Season 1** (which track verified software and GPU benchmarks in [`constellation-eval`](https://github.com/TheGalaxy404/constellation-eval)), these future season arcs adapt conceptual `/sandbox` and `/theory` volumes (`TRL 1–2`).
 
@@ -41,6 +41,16 @@ Four *Programming Pallas Cat* teaser covers previewing upcoming standalone seaso
       </a><br />
       <sub>Null calmly pulls the <code>FRICTION</code> brake lever on a roaring <code>VELOCITY</code> engine while Void monitors the <code>INTENT</code> gauge and <code>.EXE</code> tends a tiny oak sapling.</sub><br />
       <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/04_the_friction_paradox.md">Read Lab Volume 4 (~20 KB) &rarr;</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/05_grounded_ai_architectures_and_self_training.md">
+        <img src="05_Cover_Grounded_AI_And_Self_Training.jpg" alt="Future Season Lab Vol. 5: Grounded AI and Self-Training" width="340" /><br />
+        <b>Future Season • Lab Vol. 5: Grounded AI &amp; Self-Training</b>
+      </a><br />
+      <sub>Null, Void (<code>SPINE</code> switch), Pointer, Pip inside a self-training loop, and <code>.EXE</code> around a 4-layer bottom-up physics pyramid exploring verifiable self-training, <code>O.C.R.E.</code> loops, and <code>2×2</code> RLHF decoupling.</sub><br />
+      <a href="https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/05_grounded_ai_architectures_and_self_training.md">Read Lab Volume 5 (~20 KB) &rarr;</a>
     </td>
   </tr>
 </table>
