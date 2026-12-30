@@ -112,4 +112,6 @@ All local benchmarks ran on a single consumer 16 GB GPU (`Gemma 4 26B A4B QAT` u
 
 ---
 
+> **Continue Into Season 2 (`v1.1.2 → v1.3.3`):** For the 6-vendor single-GPU showdown, structured `VERDICT_JSON` migration, four-pass static-audit boss rush, and the live `248`-run / `2,657`-sample ledger, see [**Lab Vol. 9: The Review-Bus Chronicles — Season 2**](https://github.com/TheGalaxy404/pallas-sandbox-lab/blob/main/volumes/09_review_bus_chronicles_season_2.md) or inspect [**`constellation-eval/results/SUMMARY.md`**](https://github.com/TheGalaxy404/constellation-eval/blob/main/results/SUMMARY.md).
+
 [&larr; Back to Season 1 Comic Slides](README.md) | [Explore Future Season Previews &rarr;](../future-seasons-preview/README.md) | [Inspect Source Code (`constellation-eval`)](https://github.com/TheGalaxy404/constellation-eval)
